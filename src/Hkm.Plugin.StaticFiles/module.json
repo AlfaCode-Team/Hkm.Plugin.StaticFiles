@@ -1,0 +1,22 @@
+{
+  "name": "staticfiles",
+  "version": "1.0.0",
+  "solves": "http.static",
+  "type": "module",
+
+  "description": "Serves files from a root directory, with ETags, conditional requests, byte ranges and pre-compressed variants.",
+
+  "requires": ["http.protocol"],
+  "exposes": ["StaticFileOptions"],
+
+  "config": [
+    { "key": "STATIC_ROOT", "default": "wwwroot" },
+    { "key": "STATIC_PREFIX", "default": "/" },
+    { "key": "STATIC_CACHE_SECONDS", "type": "int", "default": 3600 },
+    { "key": "STATIC_IMMUTABLE_CACHE_SECONDS", "type": "int", "default": 31536000 },
+    { "key": "STATIC_SERVE_PRECOMPRESSED", "type": "bool", "default": true },
+    { "key": "STATIC_INDEX_FILE", "default": "index.html" },
+    { "key": "STATIC_DIRECTORY_LISTING", "type": "bool", "default": false },
+    { "key": "STATIC_METADATA_CACHE_ENTRIES", "type": "int", "default": 1024 }
+  ]
+}

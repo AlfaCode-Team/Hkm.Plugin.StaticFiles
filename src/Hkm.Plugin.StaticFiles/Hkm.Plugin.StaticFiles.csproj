@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- http.static — serving files from disk. Caching, ranges, conditional requests. -->
+  <PropertyGroup>
+    <RootNamespace>Hkm.Plugin.StaticFiles</RootNamespace>
+    <AssemblyName>Hkm.Plugin.StaticFiles</AssemblyName>
+    <IsPackable>true</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AlfacodeTeam.ServicePlatform.Kernel" Version="[$(HkmVersion)]" />
+    <PackageReference Include="Hkm.Plugin.Http" Version="[$(HkmVersion)]" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="module.json" LogicalName="module.json" />
+  </ItemGroup>
+
+</Project>
